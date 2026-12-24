@@ -24,7 +24,7 @@ A moulded part must cool before it can be pushed out, and that wait takes up mos
 
 ![Cooling time for each layout](images/3_cooling_time.png)
 
-- **Drilled holes beat the 3D-printed loop.** Printed steel carries heat less well.
+- **In this study, drilled holes beat the 3D-printed loop** (22.8 s against 24.5 s), because printed steel carries heat less well. In the same steel as the drilled core, the loop was slightly faster (21.0 s), but it could not be drilled.
 - **The four screw posts are the slowest part to cool,** not the walls. They are the dark red areas below.
 - **Suggested changes:** make the posts thinner (5 to 4.5 mm) and drill the holes 6.5 mm deeper. In the simulation this cuts cooling time by 21%.
 
