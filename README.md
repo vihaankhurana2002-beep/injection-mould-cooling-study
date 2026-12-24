@@ -4,11 +4,11 @@ I had 3D-printed a box for a posture-sensing chair. Here I modelled a mould to m
 
 *Self-directed project, December 2026. Fusion 360 and Python.*
 
-![Four moulding machines, each with a different cooling design, dropping finished boxes](images/5_machines.gif)
+![Eight moulding machines, each with a different cooling design, dropping finished boxes](images/5_machines.gif)
 
-Each machine makes the same box. Only the cooling design changes. After 5 minutes they have made 6, 9, 10 and 12 boxes.
+Each machine makes the same box. Only the cooling design changes. After 5 minutes, the mould with no water in the core has made 6 boxes, my first design 10, and the suggested changes 12. Copper alloy pins with both changes make 14, but copper costs more and wears faster than steel.
 
-**[Play the interactive version with all 8 designs](https://vihaankhurana2002-beep.github.io/projects/injection-mould.html)**
+**[Watch it larger on my website](https://vihaankhurana2002-beep.github.io/projects/injection-mould.html)**
 
 ## The box and the mould
 
